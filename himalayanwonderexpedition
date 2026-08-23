@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himalayan Wonder Expedition — Discover the Soul of Bhutan</title>
+<meta name="description" content="Handcrafted journeys through Bhutan with local experts — ancient monasteries, hidden valleys, vibrant festivals and breathtaking Himalayan landscapes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1E4D3A;
+  --forest-dark:#12302A;
+  --gold:#C79A3B;
+  --gold-light:#E4C888;
+  --burgundy:#7C2D3A;
+  --ivory:#F9F7F2;
+  --ivory-deep:#F0EBDF;
+  --ink:#231F1A;
+  --ink-soft:#544D42;
+  --line:rgba(30,77,58,0.14);
+  --flag-blue:#3E6B8F;
+  --flag-white:#F4F1E8;
+  --flag-red:#A5372F;
+  --flag-green:#3F6B45;
+  --flag-yellow:#D8A73B;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--ivory);
+  color:var(--ink);
+  font-family:'Inter',sans-serif;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4,.font-display{font-family:'Playfair Display',serif;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+.container{max-width:1240px;margin:0 auto;padding:0 28px;}
+.eyebrow{
+  font-family:'Inter',sans-serif;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  font-size:12px;
+  font-weight:600;
+  color:var(--gold);
+}
+
+/* ---- Prayer-flag rule: five-colour thread used as our signature divider ---- */
+.flag-rule{
+  height:4px;
+  width:78px;
+  display:flex;
+  border-radius:2px;
+  overflow:hidden;
+  margin:18px 0 0;
+}
+.flag-rule span{flex:1;}
+.flag-rule span:nth-child(1){background:var(--flag-blue);}
+.flag-rule span:nth-child(2){background:var(--flag-white);}
+.flag-rule span:nth-child(3){background:var(--flag-red);}
+.flag-rule span:nth-child(4){background:var(--flag-green);}
+.flag-rule span:nth-child(5){background:var(--flag-yellow);}
+.flag-rule.center{margin-left:auto;margin-right:auto;}
+
+/* ---- Rabsel window clip — the trapezoidal Bhutanese window frame, our recurring signature shape ---- */
+.rabsel{
+  clip-path: polygon(8% 0%, 92% 0%, 100% 100%, 0% 100%);
+}
+.rabsel-top{
+  clip-path: polygon(0% 6%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* ---------- Nav ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:22px 0;
+  transition:background .4s ease, padding .4s ease, box-shadow .4s ease;
+}
+.nav .container{display:flex;align-items:center;justify-content:space-between;}
+.nav.solid{
+  background:rgba(249,247,242,0.96);
+  padding:14px 0;
+  box-shadow:0 1px 0 var(--line);
+  backdrop-filter:blur(8px);
+}
+.nav-logo{
+  font-family:'Playfair Display',serif;
+  font-size:20px;
+  font-weight:600;
+  letter-spacing:.02em;
+  color:#fff;
+  transition:color .4s ease;
+  display:flex;flex-direction:column;line-height:1.05;
+}
+.nav-logo small{
+  font-family:'Inter',sans-serif;
+  font-size:9.5px;
+  letter-spacing:.28em;
+  font-weight:500;
+  color:var(--gold-light);
+  text-transform:uppercase;
+  margin-top:3px;
+}
+.nav.solid .nav-logo{color:var(--forest);}
+.nav-links{display:flex;align-items:center;gap:34px;}
+.nav-links a{
+  color:#fff;font-size:13.5px;font-weight:500;letter-spacing:.03em;
+  padding-bottom:4px;border-bottom:1px solid transparent;
+  transition:color .4s ease, border-color .3s ease;
+}
+.nav.solid .nav-links a{color:var(--ink);}
+.nav-links a:hover{border-color:var(--gold);}
+.nav-cta{
+  background:var(--gold);color:var(--forest-dark)!important;
+  padding:10px 22px;border-radius:2px;font-weight:600!important;
+  font-size:12.5px!important;letter-spacing:.05em;
+  border-bottom:none!important;
+}
+.nav-cta:hover{background:var(--gold-light);}
+.nav-burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;}
+.nav-burger span{width:22px;height:2px;background:#fff;transition:.3s;}
+.nav.solid .nav-burger span{background:var(--forest);}
+.mobile-menu{
+  position:fixed;inset:0;background:var(--forest-dark);z-index:99;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
+  transform:translateY(-100%);transition:transform .45s cubic-bezier(.7,0,.2,1);
+}
+.mobile-menu.open{transform:translateY(0);}
+.mobile-menu a{color:var(--ivory);font-family:'Playfair Display',serif;font-size:26px;}
+.mobile-menu .nav-cta{margin-top:10px;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;height:100vh;min-height:640px;
+  display:flex;align-items:flex-end;
+  overflow:hidden;
+}
+.hero-media{position:absolute;inset:0;z-index:0;}
+.hero-media img{
+  width:100%;height:100%;object-fit:cover;
+  transform:scale(1.08);
+  animation:heroZoom 16s ease-out forwards;
+}
+@keyframes heroZoom{to{transform:scale(1);}}
+.hero-media::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg, rgba(18,48,42,.35) 0%, rgba(18,48,42,.15) 32%, rgba(18,48,42,.55) 78%, rgba(18,48,42,.86) 100%);
+}
+.hero-content{position:relative;z-index:2;color:#fff;padding:0 28px 88px;max-width:1240px;margin:0 auto;width:100%;}
+.hero-content .eyebrow{color:var(--gold-light);opacity:0;animation:riseIn .9s ease forwards .3s;}
+.hero-content h1{
+  font-size:clamp(38px,6.4vw,84px);
+  font-weight:600;line-height:1.05;margin:14px 0 20px;max-width:820px;
+  opacity:0;animation:riseIn 1s ease forwards .5s;
+}
+.hero-content p{
+  font-size:clamp(15px,1.6vw,19px);line-height:1.6;max-width:520px;color:rgba(255,255,255,.88);
+  font-weight:300;margin:0 0 34px;
+  opacity:0;animation:riseIn 1s ease forwards .75s;
+}
+@keyframes riseIn{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;opacity:0;animation:riseIn 1s ease forwards 1s;}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:15px 30px;font-size:13px;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;border-radius:2px;transition:all .35s ease;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--gold);color:var(--forest-dark);}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);}
+.btn-outline{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-outline:hover{background:rgba(255,255,255,.12);border-color:#fff;}
+.btn-dark{background:var(--forest);color:#fff;}
+.btn-dark:hover{background:var(--forest-dark);transform:translateY(-2px);}
+.scroll-cue{
+  position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;
+  color:rgba(255,255,255,.75);font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+}
+.scroll-cue .line{width:1px;height:34px;background:rgba(255,255,255,.5);position:relative;overflow:hidden;}
+.scroll-cue .line::after{content:'';position:absolute;top:-100%;left:0;width:100%;height:100%;background:var(--gold);animation:scrollLine 2.2s ease-in-out infinite;}
+@keyframes scrollLine{50%{top:100%;}100%{top:100%;}}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.6,.2,1), transform .9s cubic-bezier(.2,.6,.2,1);}
+.reveal.in{opacity:1;transform:translateY(0);}
+.reveal-stagger > *{opacity:0;transform:translateY(28px);transition:opacity .8s ease, transform .8s ease;}
+.reveal-stagger.in > *{opacity:1;transform:translateY(0);}
+.reveal-stagger.in > *:nth-child(1){transition-delay:.05s;}
+.reveal-stagger.in > *:nth-child(2){transition-delay:.13s;}
+.reveal-stagger.in > *:nth-child(3){transition-delay:.21s;}
+.reveal-stagger.in > *:nth-child(4){transition-delay:.29s;}
+.reveal-stagger.in > *:nth-child(5){transition-delay:.37s;}
+.reveal-stagger.in > *:nth-child(6){transition-delay:.45s;}
+
+/* ---------- Section frame ---------- */
+section{position:relative;}
+.section-pad{padding:118px 0;}
+.section-pad-sm{padding:90px 0;}
+.alt-bg{background:var(--ivory-deep);}
+.section-head{max-width:640px;margin-bottom:64px;}
+.section-head h2{font-size:clamp(30px,3.6vw,46px);font-weight:600;color:var(--forest);margin:16px 0 18px;line-height:1.12;}
+.section-head p{color:var(--ink-soft);font-size:16px;line-height:1.7;font-weight:300;}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+
+/* ---------- Why cards ---------- */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:1px solid var(--line);}
+.why-card{background:var(--ivory);padding:44px 36px;transition:background .4s ease;}
+.why-card:hover{background:#fff;}
+.why-card .num{font-family:'Playfair Display',serif;font-size:14px;color:var(--gold);font-style:italic;}
+.why-card h3{font-size:19px;color:var(--forest);margin:18px 0 12px;font-weight:600;}
+.why-card p{font-size:14px;line-height:1.7;color:var(--ink-soft);font-weight:300;}
+.why-icon{width:38px;height:38px;color:var(--forest);margin-bottom:6px;}
+
+/* ---------- Tours ---------- */
+.tour-scroll{display:flex;gap:26px;overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;}
+.tour-scroll::-webkit-scrollbar{height:5px;}
+.tour-scroll::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px;}
+.tour-card{
+  flex:0 0 320px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);
+  cursor:pointer;transition:transform .5s ease, box-shadow .5s ease;
+}
+.tour-card:hover{transform:translateY(-8px);box-shadow:0 24px 46px rgba(30,77,58,.15);}
+.tour-media{height:220px;overflow:hidden;position:relative;}
+.tour-media img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease;}
+.tour-card:hover .tour-media img{transform:scale(1.08);}
+.tour-days{
+  position:absolute;top:16px;left:16px;background:rgba(18,48,42,.82);color:var(--gold-light);
+  font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:7px 13px;border-radius:2px;font-weight:600;
+}
+.tour-body{padding:26px 24px 30px;}
+.tour-body h3{font-size:20px;color:var(--forest);margin:0 0 10px;font-weight:600;}
+.tour-body p{font-size:13.5px;color:var(--ink-soft);line-height:1.65;font-weight:300;margin:0 0 16px;}
+.tour-link{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--burgundy);font-weight:600;display:inline-flex;align-items:center;gap:7px;}
+.tour-link svg{width:13px;height:13px;transition:transform .3s ease;}
+.tour-card:hover .tour-link svg{transform:translateX(5px);}
+
+/* ---------- Destinations ---------- */
+.dest-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.dest-card{
+  position:relative;height:340px;overflow:hidden;background:var(--forest-dark);
+  cursor:pointer;
+}
+.dest-card img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease, opacity .6s ease;opacity:.88;}
+.dest-card:hover img{transform:scale(1.1);opacity:1;}
+.dest-card::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg, rgba(18,48,42,0) 34%, rgba(18,48,42,.94) 100%);
+  z-index:1;
+}
+.dest-info{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 22px 24px;color:#fff;}
+.dest-info .eyebrow{font-size:10px;color:var(--gold-light);}
+.dest-info h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:600;margin:6px 0 10px;}
+.dest-desc{
+  font-size:12.5px;line-height:1.65;color:rgba(255,255,255,.86);font-weight:300;
+  max-height:0;overflow:hidden;opacity:0;transition:max-height .5s ease, opacity .4s ease, margin .4s ease;
+}
+.dest-card:hover .dest-desc{max-height:160px;opacity:1;margin-top:4px;}
+.dest-landmark{font-size:11px;color:var(--gold-light);margin-top:9px;font-style:italic;font-family:'Playfair Display',serif;}
+
+/* ---------- Festivals timeline ---------- */
+.fest-scroll{display:flex;gap:0;overflow-x:auto;padding-bottom:10px;-webkit-overflow-scrolling:touch;}
+.fest-scroll::-webkit-scrollbar{height:5px;}
+.fest-scroll::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px;}
+.fest-item{flex:0 0 280px;padding:0 20px;position:relative;}
+.fest-item::before{
+  content:'';position:absolute;top:0;left:0;right:20px;height:2px;background:var(--line);
+}
+.fest-item:first-child::before{left:20px;}
+.fest-dot{width:9px;height:9px;border-radius:50%;background:var(--gold);position:absolute;top:-4px;left:20px;}
+.fest-month{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--burgundy);font-weight:600;margin:26px 0 14px;}
+.fest-media{height:170px;overflow:hidden;margin-bottom:16px;}
+.fest-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease;}
+.fest-item:hover .fest-media img{transform:scale(1.07);}
+.fest-item h4{font-size:18px;color:var(--forest);margin:0 0 6px;font-weight:600;}
+.fest-loc{font-size:11.5px;color:var(--ink-soft);margin-bottom:10px;letter-spacing:.03em;}
+.fest-desc{font-size:13px;line-height:1.6;color:var(--ink-soft);font-weight:300;}
+
+/* ---------- Stats ---------- */
+.stats-band{background:var(--forest);color:#fff;padding:90px 0;position:relative;overflow:hidden;}
+.stats-band::before{
+  content:'';position:absolute;inset:0;opacity:.06;
+  background-image:radial-gradient(circle at 20% 30%, #fff 0, transparent 45%), radial-gradient(circle at 85% 70%, #fff 0, transparent 40%);
+}
+.stats-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;position:relative;z-index:1;text-align:center;}
+.stat-num{font-family:'Playfair Display',serif;font-size:clamp(30px,3.4vw,52px);color:var(--gold-light);font-weight:600;}
+.stat-label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-top:10px;font-weight:400;}
+
+/* ---------- Testimonials ---------- */
+.testi-wrap{position:relative;max-width:760px;margin:0 auto;text-align:center;}
+.testi-slide{display:none;}
+.testi-slide.active{display:block;animation:riseIn .7s ease;}
+.testi-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(19px,2.3vw,27px);color:var(--forest);line-height:1.55;}
+.testi-name{margin-top:26px;font-size:14px;font-weight:600;letter-spacing:.03em;color:var(--ink);}
+.testi-loc{font-size:12.5px;color:var(--ink-soft);margin-top:3px;}
+.testi-dots{display:flex;gap:9px;justify-content:center;margin-top:38px;}
+.testi-dots button{width:8px;height:8px;border-radius:50%;background:var(--line);border:none;cursor:pointer;padding:0;transition:.3s;}
+.testi-dots button.active{background:var(--gold);width:22px;border-radius:4px;}
+
+/* ---------- Gallery ---------- */
+.gallery{columns:4 220px;column-gap:16px;}
+.gallery img{width:100%;margin-bottom:16px;border-radius:1px;cursor:pointer;transition:transform .5s ease, filter .5s ease;}
+.gallery img:hover{transform:scale(1.02);filter:brightness(1.05);}
+.lightbox{position:fixed;inset:0;background:rgba(18,20,16,.94);z-index:200;display:none;align-items:center;justify-content:center;padding:40px;}
+.lightbox.open{display:flex;}
+.lightbox img{max-height:88vh;max-width:88vw;object-fit:contain;}
+.lightbox-close{position:absolute;top:26px;right:34px;color:#fff;font-size:32px;cursor:pointer;font-weight:300;}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;}
+.about-media{position:relative;height:520px;}
+.about-media img{width:100%;height:100%;object-fit:cover;}
+.about-media .rabsel{position:absolute;bottom:-40px;left:-40px;width:220px;height:170px;border:6px solid var(--ivory);box-shadow:0 20px 40px rgba(0,0,0,.2);}
+.about-media .rabsel img{height:100%;}
+.about-copy p{font-size:16px;line-height:1.8;color:var(--ink-soft);font-weight:300;margin-bottom:18px;}
+
+/* ---------- CTA ---------- */
+.cta-band{position:relative;padding:140px 0;text-align:center;color:#fff;overflow:hidden;}
+.cta-band .hero-media img{transform:scale(1);}
+.cta-band h2{font-size:clamp(30px,4.2vw,54px);font-weight:600;max-width:720px;margin:18px auto 30px;}
+.cta-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;}
+.field{margin-bottom:20px;}
+.field label{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px;font-weight:600;}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);background:#fff;padding:13px 15px;font-family:'Inter',sans-serif;
+  font-size:14.5px;color:var(--ink);border-radius:1px;
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);}
+.contact-info-item{display:flex;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);}
+.contact-info-item:last-child{border-bottom:none;}
+.contact-info-item svg{width:20px;height:20px;color:var(--gold);flex-shrink:0;margin-top:2px;}
+.contact-info-item h4{font-size:14px;color:var(--forest);margin:0 0 4px;font-weight:600;}
+.contact-info-item p{font-size:13.5px;color:var(--ink-soft);line-height:1.6;margin:0;font-weight:300;}
+
+/* ---------- Footer ---------- */
+footer{background:var(--forest-dark);color:rgba(255,255,255,.78);padding:80px 0 30px;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:50px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-logo{font-family:'Playfair Display',serif;color:#fff;font-size:22px;font-weight:600;}
+.footer-grid p{font-size:13.5px;line-height:1.75;font-weight:300;margin-top:16px;color:rgba(255,255,255,.62);}
+.footer-col h4{color:#fff;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px;font-weight:600;}
+.footer-col a{display:block;font-size:13.5px;margin-bottom:12px;color:rgba(255,255,255,.68);transition:color .3s;font-weight:300;}
+.footer-col a:hover{color:var(--gold-light);}
+.social-row{display:flex;gap:12px;margin-top:20px;}
+.social-row a{
+  width:36px;height:36px;border:1px solid rgba(255,255,255,.22);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;margin:0;
+}
+.social-row a:hover{border-color:var(--gold);background:rgba(255,255,255,.05);}
+.social-row svg{width:15px;height:15px;}
+.newsletter-row{display:flex;margin-top:18px;border:1px solid rgba(255,255,255,.22);}
+.newsletter-row input{flex:1;background:transparent;border:none;padding:12px 14px;color:#fff;font-size:13px;font-family:'Inter',sans-serif;}
+.newsletter-row input::placeholder{color:rgba(255,255,255,.45);}
+.newsletter-row button{background:var(--gold);color:var(--forest-dark);border:none;padding:0 18px;font-weight:700;font-size:13px;cursor:pointer;}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;font-size:12.5px;color:rgba(255,255,255,.48);flex-wrap:wrap;gap:10px;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .why-grid{grid-template-columns:repeat(2,1fr);}
+  .dest-grid{grid-template-columns:repeat(3,1fr);}
+  .stats-grid{grid-template-columns:repeat(3,1fr);row-gap:36px;}
+  .about-grid{grid-template-columns:1fr;}
+  .about-media{height:380px;margin-bottom:60px;}
+  .contact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;row-gap:40px;}
+  .gallery{columns:3 180px;}
+}
+@media (max-width:720px){
+  .nav-links{display:none;}
+  .nav-burger{display:flex;}
+  .why-grid{grid-template-columns:1fr;}
+  .dest-grid{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .section-pad{padding:78px 0;}
+  .footer-grid{grid-template-columns:1fr;gap:36px;}
+  .gallery{columns:2 150px;}
+  .about-media .rabsel{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="container">
+    <a href="#home" class="nav-logo">Himalayan Wonder<small>Expedition · Bhutan</small></a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#tours">Tours</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#festivals">Festivals</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-cta">Plan Your Trip</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#tours">Tours</a>
+  <a href="#destinations">Destinations</a>
+  <a href="#festivals">Festivals</a>
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="btn btn-primary nav-cta">Plan Your Trip</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="home">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1638245771029-9bdb1e3e7a01?auto=format&fit=crop&w=2200&q=80" alt="A traditional village in a Bhutanese valley at golden hour">
+  </div>
+  <div class="hero-content">
+    <span class="eyebrow">Bumthang Valley · Central Bhutan</span>
+    <h1>Discover the Soul of Bhutan</h1>
+    <p>Experience handcrafted journeys through Bhutan with local experts, exploring ancient monasteries, hidden valleys, vibrant festivals, and breathtaking Himalayan landscapes.</p>
+    <div class="hero-actions">
+      <a href="#tours" class="btn btn-primary">Explore Tours</a>
+      <a href="#contact" class="btn btn-outline">Customize Your Journey</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</header>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="section-pad" id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Himalayan Wonder Difference</span>
+      <h2>Why travelers trust us with their Bhutan journey</h2>
+      <div class="flag-rule"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="why-grid reveal-stagger">
+      <div class="why-card">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg>
+        <span class="num">I.</span>
+        <h3>Local Bhutanese Experts</h3>
+        <p>Every itinerary is built and guided by Bhutanese nationals who grew up among these valleys, dzongs, and festivals.</p>
+      </div>
+      <div class="why-card">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M4 6h16M4 12h10M4 18h13"/></svg>
+        <span class="num">II.</span>
+        <h3>Personalized Itineraries</h3>
+        <p>No two travelers are alike, so no two journeys are either. We shape each route around your pace and interests.</p>
+      </div>
+      <div class="why-card">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M12 2l2.6 5.9L21 9l-4.8 4.3L17.4 20 12 16.6 6.6 20l1.2-6.7L3 9l6.4-1.1z"/></svg>
+        <span class="num">III.</span>
+        <h3>Licensed Tour Operator</h3>
+        <p>Fully licensed under Bhutan's Tourism Council, ensuring every journey meets the kingdom's high standards.</p>
+      </div>
+      <div class="why-card">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.4"/></svg>
+        <span class="num">IV.</span>
+        <h3>Authentic Cultural Experiences</h3>
+        <p>Village meals, temple blessings, and quiet conversations with monks — the moments no brochure can promise.</p>
+      </div>
+      <div class="why-card">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M12 3c-4 3-6 6-6 10a6 6 0 0012 0c0-4-2-7-6-10z"/></svg>
+        <span class="num">V.</span>
+        <h3>Sustainable &amp; Responsible Tourism</h3>
+        <p>Rooted in Bhutan's High Value, Low Impact philosophy, protecting the forests and culture we love to share.</p>
+      </div>
+      <div class="why-card">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M22 16.9V19a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 1h2.2a2 2 0 012 1.7c.1 1 .3 2 .7 3a2 2 0 01-.5 2.1L7.6 8.9a16 16 0 006 6l1.1-1a2 2 0 012.1-.5c1 .4 2 .6 3 .7a2 2 0 011.7 2z"/></svg>
+        <span class="num">VI.</span>
+        <h3>Dedicated Travel Support</h3>
+        <p>From your first enquiry to touchdown back home, one dedicated coordinator is with you at every step.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOURS ============ -->
+<section class="section-pad alt-bg" id="tours">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Featured Journeys</span>
+      <h2>Tour packages, handcrafted by duration and spirit</h2>
+      <div class="flag-rule"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="tour-scroll reveal">
+      <div class="tour-card">
+        <div class="tour-media">
+          <img src="https://images.unsplash.com/photo-1578556881786-851d4b79cb73?auto=format&fit=crop&w=1000&q=80" alt="Cliffside monastery above Paro valley">
+          <span class="tour-days">5 Days</span>
+        </div>
+        <div class="tour-body">
+          <h3>Discover Western Bhutan</h3>
+          <p>A first taste of the kingdom — Paro's cliffside monastery, Thimphu's markets, and the fertile Punakha valley.</p>
+          <span class="tour-link">View Itinerary <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+      <div class="tour-card">
+        <div class="tour-media">
+          <img src="https://images.unsplash.com/photo-1608659377506-3b4fec4f7634?auto=format&fit=crop&w=1000&q=80" alt="Gilded Buddha statue under open sky">
+          <span class="tour-days">7 Days</span>
+        </div>
+        <div class="tour-body">
+          <h3>Spiritual Bhutan</h3>
+          <p>Monastery stays, meditation with resident monks, and pilgrimages to the kingdom's most sacred sites.</p>
+          <span class="tour-link">View Itinerary <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+      <div class="tour-card">
+        <div class="tour-media">
+          <img src="https://images.unsplash.com/photo-1585904194096-15ef66ccd234?auto=format&fit=crop&w=1000&q=80" alt="Dancers in traditional costume at a Bhutanese festival">
+          <span class="tour-days">8 Days</span>
+        </div>
+        <div class="tour-body">
+          <h3>Cultural Highlights</h3>
+          <p>Dzongs, weaving villages, archery matches, and a front-row seat to Bhutan's living festival traditions.</p>
+          <span class="tour-link">View Itinerary <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+      <div class="tour-card">
+        <div class="tour-media">
+          <img src="https://images.unsplash.com/photo-1617469165786-8007eda3caa7?auto=format&fit=crop&w=1000&q=80" alt="Remote temple in eastern Bhutan's forested hills">
+          <span class="tour-days">10 Days</span>
+        </div>
+        <div class="tour-body">
+          <h3>Hidden Eastern Bhutan</h3>
+          <p>Beyond the usual trail — Mongar, Lhuentse and Trashiyangtse, where few outside travelers ever wander.</p>
+          <span class="tour-link">View Itinerary <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+      <div class="tour-card">
+        <div class="tour-media">
+          <img src="https://images.unsplash.com/photo-1615966192427-10aa89bce5ef?auto=format&fit=crop&w=1000&q=80" alt="Prayer flags strung across a high mountain pass">
+          <span class="tour-days">12 Days</span>
+        </div>
+        <div class="tour-body">
+          <h3>Jomolhari Trek</h3>
+          <p>Alpine meadows, yak herders' camps, and sweeping views of Bhutan's second-highest peak, Mount Jomolhari.</p>
+          <span class="tour-link">View Itinerary <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+      <div class="tour-card">
+        <div class="tour-media">
+          <img src="https://images.unsplash.com/photo-1665730594190-239a65004ef3?auto=format&fit=crop&w=1000&q=80" alt="Snow-dusted monastery buildings in the high Himalayas">
+          <span class="tour-days">24 Days</span>
+        </div>
+        <div class="tour-body">
+          <h3>Snowman Trek</h3>
+          <p>Widely regarded as the world's hardest trek — remote glacial passes through Bhutan's untouched far north.</p>
+          <span class="tour-link">View Itinerary <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DESTINATIONS ============ -->
+<section class="section-pad" id="destinations">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Explore Bhutan</span>
+      <h2>Sixteen dzongkhags, each with its own character</h2>
+      <p>Bhutan is divided into twenty dzongkhags, or districts. Here are sixteen worth building a journey around, from the fertile west to the wild, little-visited east.</p>
+      <div class="flag-rule"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="dest-grid reveal-stagger">
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1584003734930-b12779f66351?auto=format&fit=crop&w=900&q=80" alt="Farmhouse in the green fields of Bumthang">
+        <div class="dest-info">
+          <span class="eyebrow">Central Bhutan</span>
+          <h3>Bumthang</h3>
+          <div class="dest-desc">The spiritual heartland of Bhutan, home to four wide valleys, ancient temples and the country's only brewery.<div class="dest-landmark">Jakar Dzong · Kurjey Lhakhang</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1578556881786-851d4b79cb73?auto=format&fit=crop&w=900&q=80" alt="Monastery clinging to a cliff above Paro valley">
+        <div class="dest-info">
+          <span class="eyebrow">Western Bhutan</span>
+          <h3>Paro</h3>
+          <div class="dest-desc">A wide, fertile valley and the country's only international airport, framed by pine ridges and a cliffside monastery.<div class="dest-landmark">Paro Taktsang · Rinpung Dzong</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1590580673100-ee7ee687bfa6?auto=format&fit=crop&w=900&q=80" alt="Government building on a hillside in Thimphu">
+        <div class="dest-info">
+          <span class="eyebrow">Capital District</span>
+          <h3>Thimphu</h3>
+          <div class="dest-desc">Bhutan's capital, where traditional architecture meets a small, walkable city with no traffic lights by design.<div class="dest-landmark">Tashichho Dzong · Buddha Dordenma</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1580649851649-992b28f56e98?auto=format&fit=crop&w=900&q=80" alt="Dzong beside a river in Punakha">
+        <div class="dest-info">
+          <span class="eyebrow">Western Bhutan</span>
+          <h3>Punakha</h3>
+          <div class="dest-desc">Bhutan's former capital, cradled between two rivers, home to the most photographed dzong in the kingdom.<div class="dest-landmark">Punakha Dzong · Khamsum Yulley Chorten</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1729174518995-8c4546b3dd53?auto=format&fit=crop&w=900&q=80" alt="Wide glacial valley of Phobjikha">
+        <div class="dest-info">
+          <span class="eyebrow">Central Bhutan</span>
+          <h3>Phobjikha</h3>
+          <div class="dest-desc">A glacial valley of open marshland, the winter home of the endangered black-necked crane.<div class="dest-landmark">Gangtey Monastery</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1697601287491-e4fe5b747f58?auto=format&fit=crop&w=900&q=80" alt="Rolling green hills near Haa valley">
+        <div class="dest-info">
+          <span class="eyebrow">Western Bhutan</span>
+          <h3>Haa</h3>
+          <div class="dest-desc">One of the last valleys opened to travelers, still defined by yak herding and quiet, forested slopes.<div class="dest-landmark">Lhakhang Karpo · Lhakhang Nagpo</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1729176989417-10cab5aa9076?auto=format&fit=crop&w=900&q=80" alt="Historic building overlooking central Bhutan">
+        <div class="dest-info">
+          <span class="eyebrow">Central Bhutan</span>
+          <h3>Trongsa</h3>
+          <div class="dest-desc">Ancestral seat of Bhutan's royal family, perched above a gorge on the historic east–west trade route.<div class="dest-landmark">Trongsa Dzong · Ta Dzong</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1665733100497-d5fa2f7dc4bb?auto=format&fit=crop&w=900&q=80" alt="Wangdue Phodrang dzong on a ridge">
+        <div class="dest-info">
+          <span class="eyebrow">Western Bhutan</span>
+          <h3>Wangdue Phodrang</h3>
+          <div class="dest-desc">A gateway between west and central Bhutan, known for slate carving, bamboo work and a rebuilt ridge-top dzong.<div class="dest-landmark">Wangdue Phodrang Dzong</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1598869012638-f5351b49498f?auto=format&fit=crop&w=900&q=80" alt="Remote dzong on a rocky mountain in Gasa">
+        <div class="dest-info">
+          <span class="eyebrow">Northern Bhutan</span>
+          <h3>Gasa</h3>
+          <div class="dest-desc">Bhutan's most remote and least populated district, gateway to hot springs and the high Snowman Trek route.<div class="dest-landmark">Gasa Dzong</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1617469165786-8007eda3caa7?auto=format&fit=crop&w=900&q=80" alt="Forested temple in Mongar, eastern Bhutan">
+        <div class="dest-info">
+          <span class="eyebrow">Eastern Bhutan</span>
+          <h3>Mongar</h3>
+          <div class="dest-desc">A gateway to eastern Bhutan, reached by a dramatic mountain road through pine and rhododendron forest.<div class="dest-landmark">Mongar Dzong</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1665730808817-c8711d695278?auto=format&fit=crop&w=900&q=80" alt="Hillside monastery in Lhuentse">
+        <div class="dest-info">
+          <span class="eyebrow">Eastern Bhutan</span>
+          <h3>Lhuentse</h3>
+          <div class="dest-desc">Ancestral home of Bhutan's royal dynasty, celebrated for the finest hand-woven textiles in the country.<div class="dest-landmark">Lhuentse Dzong · Kilung Lhakhang</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1597658333270-8c0d8f0eb845?auto=format&fit=crop&w=900&q=80" alt="Traditional homes near Trashigang in eastern Bhutan">
+        <div class="dest-info">
+          <span class="eyebrow">Eastern Bhutan</span>
+          <h3>Trashigang</h3>
+          <div class="dest-desc">The largest of the eastern districts, a crossroads of trade routes and diverse ethnic communities.<div class="dest-landmark">Trashigang Dzong</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1665730594190-239a65004ef3?auto=format&fit=crop&w=900&q=80" alt="Snow dusted rooftops near Trashiyangtse">
+        <div class="dest-info">
+          <span class="eyebrow">Eastern Bhutan</span>
+          <h3>Trashiyangtse</h3>
+          <div class="dest-desc">A quiet far-eastern district known for wooden bowl craftsmanship and the black-necked crane's eastern habitat.<div class="dest-landmark">Chorten Kora</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1663583942499-f8cff8e49e04?auto=format&fit=crop&w=900&q=80" alt="Forested landscape of Zhemgang">
+        <div class="dest-info">
+          <span class="eyebrow">Southern Bhutan</span>
+          <h3>Zhemgang</h3>
+          <div class="dest-desc">Bhutan's most densely forested district, rich with subtropical wildlife including the endangered golden langur.<div class="dest-landmark">Zhemgang Dzong</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1650747858910-5d48a4116296?auto=format&fit=crop&w=900&q=80" alt="Suspension bridge crossing a river gorge in Chhukha">
+        <div class="dest-info">
+          <span class="eyebrow">Southwestern Bhutan</span>
+          <h3>Chhukha</h3>
+          <div class="dest-desc">A steep river-carved district powering much of Bhutan's hydroelectricity, laced with dramatic bridges and gorges.<div class="dest-landmark">Chhukha Dzong</div></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1697601287571-8099b071466c?auto=format&fit=crop&w=900&q=80" alt="Aerial view of rice fields near Samdrup Jongkhar">
+        <div class="dest-info">
+          <span class="eyebrow">Southeastern Bhutan</span>
+          <h3>Samdrup Jongkhar</h3>
+          <div class="dest-desc">A low-lying border district of rice terraces and dense forest, the quiet gateway to Bhutan's far southeast.<div class="dest-landmark">Samdrup Jongkhar Dzong</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FESTIVALS ============ -->
+<section class="section-pad alt-bg" id="festivals">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Festivals &amp; Events</span>
+      <h2>A calendar built around masked dances and mountain gatherings</h2>
+      <div class="flag-rule"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="fest-scroll reveal">
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">February · Paro</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1585904194096-15ef66ccd234?auto=format&fit=crop&w=700&q=80" alt="Masked dancers at Paro Tshechu"></div>
+        <h4>Paro Tshechu</h4>
+        <p class="fest-loc">Rinpung Dzong, Paro</p>
+        <p class="fest-desc">Bhutan's most iconic festival — five days of sacred Cham dances, ending with a giant thangka unveiled at dawn.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">September–October · Thimphu</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1665732593594-091b20d28e27?auto=format&fit=crop&w=700&q=80" alt="Crowd gathered on a hillside for Thimphu Tshechu"></div>
+        <h4>Thimphu Tshechu</h4>
+        <p class="fest-loc">Tashichho Dzong, Thimphu</p>
+        <p class="fest-desc">The capital's largest gathering, drawing families from across the country in their finest handwoven kira and gho.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">February–March · Punakha</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1578556881767-c2cf0bfc9ea3?auto=format&fit=crop&w=700&q=80" alt="Fortress dzong setting of Punakha Drubchen">
+        </div>
+        <h4>Punakha Drubchen</h4>
+        <p class="fest-loc">Punakha Dzong, Punakha</p>
+        <p class="fest-desc">A dramatic re-enactment of a seventeenth-century battle, staged by monks and villagers in period costume.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">October–November · Bumthang</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1555821108-3fb2763b226a?auto=format&fit=crop&w=700&q=80" alt="Sacred fire ceremony imagery associated with Jambay Lhakhang Drup"></div>
+        <h4>Jambay Lhakhang Drup</h4>
+        <p class="fest-loc">Jambay Lhakhang, Bumthang</p>
+        <p class="fest-desc">One of Bhutan's oldest festivals, famous for its midnight fire ritual and the sacred naked dance at dawn.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">November · Phobjikha</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1729174518995-8c4546b3dd53?auto=format&fit=crop&w=700&q=80" alt="Glacial marshland of Phobjikha valley"></div>
+        <h4>Black-Necked Crane Festival</h4>
+        <p class="fest-loc">Gangtey Monastery, Phobjikha</p>
+        <p class="fest-desc">A community celebration marking the arrival of the rare black-necked crane to its winter feeding grounds.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">October · Gasa</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1598869012638-f5351b49498f?auto=format&fit=crop&w=700&q=80" alt="Highland district of Gasa in the mountains"></div>
+        <h4>Royal Highland Festival</h4>
+        <p class="fest-loc">Laya, Gasa</p>
+        <p class="fest-desc">A gathering of Bhutan's highland herding communities, with yak displays, archery and nomadic sport.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">July · Haa</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1697601287491-e4fe5b747f58?auto=format&fit=crop&w=700&q=80" alt="Green highland valley of Haa"></div>
+        <h4>Haa Summer Festival</h4>
+        <p class="fest-loc">Haa Valley</p>
+        <p class="fest-desc">A showcase of nomadic life — yak-hair tents, traditional games, mountain cuisine and folk performance.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">September–October · Wangdue</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1665733100497-d5fa2f7dc4bb?auto=format&fit=crop&w=700&q=80" alt="Ridge-top dzong of Wangdue Phodrang"></div>
+        <h4>Wangdue Tshechu</h4>
+        <p class="fest-loc">Wangdue Phodrang Dzong</p>
+        <p class="fest-desc">A lively three-day tshechu of masked dance and drama, held on the dzong's ridge above the river gorge.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">September–October · Phobjikha</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1608659377506-3b4fec4f7634?auto=format&fit=crop&w=700&q=80" alt="Golden statue associated with Gangtey Monastery"></div>
+        <h4>Gangtey Tshechu</h4>
+        <p class="fest-loc">Gangtey Monastery, Phobjikha</p>
+        <p class="fest-desc">A serene monastic tshechu performed by monks against the wide marshland backdrop of the crane valley.</p>
+      </div>
+      <div class="fest-item"><span class="fest-dot"></span>
+        <div class="fest-month">August–September · Zhemgang</div>
+        <div class="fest-media"><img src="https://images.unsplash.com/photo-1663583942499-f8cff8e49e04?auto=format&fit=crop&w=700&q=80" alt="Forested hills of Zhemgang"></div>
+        <h4>Matsutake Festival</h4>
+        <p class="fest-loc">Genekha &amp; central forests</p>
+        <p class="fest-desc">A harvest celebration for Bhutan's prized wild matsutake mushroom, with foraging walks and forest feasts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats-band">
+  <div class="container">
+    <div class="stats-grid reveal-stagger">
+      <div><div class="stat-num" data-count="20">0</div><div class="stat-label">Dzongkhags</div></div>
+      <div><div class="stat-num" data-count="70" data-suffix="%">0</div><div class="stat-label">Forest Coverage</div></div>
+      <div><div class="stat-num" data-count="2000" data-suffix="+">0</div><div class="stat-label">Sacred Monasteries</div></div>
+      <div><div class="stat-num" data-count="100" data-suffix="+">0</div><div class="stat-label">Hiking Trails</div></div>
+      <div><div class="stat-num" data-count="1" data-suffix="" data-static="Priceless">0</div><div class="stat-label">Cultural Heritage</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section-pad" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <img src="https://images.unsplash.com/photo-1665730012856-7acf680ad1ed?auto=format&fit=crop&w=1000&q=80" alt="Stone pathway leading to a Bhutanese temple">
+      </div>
+      <div class="about-copy reveal">
+        <span class="eyebrow">About Himalayan Wonder Expedition</span>
+        <h2 style="font-size:clamp(28px,3.2vw,42px);color:var(--forest);margin:16px 0 22px;font-weight:600;line-height:1.15;">A family of Bhutanese guides, sharing our home the way we'd want it shared</h2>
+        <p>Himalayan Wonder Expedition was founded on a simple belief: the best way to know Bhutan is through the people who call it home. Our guides were raised in the valleys we walk, the dzongs we visit, and the festivals we celebrate.</p>
+        <p>As a licensed operator under Bhutan's Tourism Council, we build every itinerary around the kingdom's High Value, Low Impact philosophy — small groups, deep access, and a lasting benefit to the communities we pass through.</p>
+        <p>From a first glimpse of Paro valley to the final farewell scarf at departure, our team stays with you, adjusting each day to the weather, the season, and what has caught your curiosity.</p>
+        <a href="#contact" class="btn btn-dark" style="margin-top:10px;">Meet Our Team</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section-pad alt-bg">
+  <div class="container">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <span class="eyebrow">Guest Testimonials</span>
+      <h2>Journeys our travelers still talk about</h2>
+      <div class="flag-rule center"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="testi-wrap reveal">
+      <div class="testi-slide active">
+        <p class="testi-quote">"Every day felt considered — never rushed, never generic. Our guide knew which courtyard would be empty at sunrise."</p>
+        <p class="testi-name">Eleanor W.</p>
+        <p class="testi-loc">Spiritual Bhutan, 7 Days</p>
+      </div>
+      <div class="testi-slide">
+        <p class="testi-quote">"We asked to slow down halfway through the trip and the whole itinerary quietly reshaped itself. That kind of flexibility is rare."</p>
+        <p class="testi-name">Marcus &amp; Ines T.</p>
+        <p class="testi-loc">Discover Western Bhutan, 5 Days</p>
+      </div>
+      <div class="testi-slide">
+        <p class="testi-quote">"Trekking to Jomolhari with a team who genuinely loved the mountain made all the difference on the hard days."</p>
+        <p class="testi-name">Priya S.</p>
+        <p class="testi-loc">Jomolhari Trek, 12 Days</p>
+      </div>
+      <div class="testi-dots">
+        <button class="active" data-i="0"></button>
+        <button data-i="1"></button>
+        <button data-i="2"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section-pad">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Photo Gallery</span>
+      <h2>Bhutan, frame by frame</h2>
+      <div class="flag-rule"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="gallery reveal" id="gallery">
+      <img src="https://images.unsplash.com/photo-1665730012856-7acf680ad1ed?auto=format&fit=crop&w=700&q=80" alt="Stone path leading to a Bhutanese temple">
+      <img src="https://images.unsplash.com/photo-1605904583059-7880dad25595?auto=format&fit=crop&w=700&q=80" alt="Monk in red robes walking through a monastery hallway">
+      <img src="https://images.unsplash.com/photo-1650747858910-5d48a4116296?auto=format&fit=crop&w=700&q=80" alt="Traveler crossing a suspension bridge in Bhutan">
+      <img src="https://images.unsplash.com/photo-1555821108-3fb2763b226a?auto=format&fit=crop&w=700&q=80" alt="Buddhist statue photography">
+      <img src="https://images.unsplash.com/photo-1580649851649-992b28f56e98?auto=format&fit=crop&w=700&q=80" alt="Traditional building beside trees and a lake">
+      <img src="https://images.unsplash.com/photo-1590580673100-ee7ee687bfa6?auto=format&fit=crop&w=700&q=80" alt="Red and white building on a mountaintop in Bhutan">
+      <img src="https://images.unsplash.com/photo-1578556881767-c2cf0bfc9ea3?auto=format&fit=crop&w=700&q=80" alt="Cliffside monastery building in Bhutan">
+      <img src="https://images.unsplash.com/photo-1597658333270-8c0d8f0eb845?auto=format&fit=crop&w=700&q=80" alt="Traditional Bhutanese houses beneath clouds">
+      <img src="https://images.unsplash.com/photo-1608659377506-3b4fec4f7634?auto=format&fit=crop&w=700&q=80" alt="Gold Buddha statue under open sky">
+      <img src="https://images.unsplash.com/photo-1729176989417-10cab5aa9076?auto=format&fit=crop&w=700&q=80" alt="Historic building set against Bhutan's mountains">
+      <img src="https://images.unsplash.com/photo-1638245771029-9bdb1e3e7a01?auto=format&fit=crop&w=700&q=80" alt="Scenic village in the Bhutanese mountains">
+      <img src="https://images.unsplash.com/photo-1585904194096-15ef66ccd234?auto=format&fit=crop&w=700&q=80" alt="Dancers in traditional dress on a festival field">
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta-band">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1617469165786-8007eda3caa7?auto=format&fit=crop&w=2000&q=80" alt="Temple perched among forested mountains at dusk">
+  </div>
+  <div class="container" style="position:relative;z-index:2;">
+    <span class="eyebrow">Begin Your Journey</span>
+    <h2>Your Bhutan adventure is one conversation away</h2>
+    <div class="cta-actions">
+      <a href="#contact" class="btn btn-primary">Plan My Bhutan Journey</a>
+      <a href="#contact" class="btn btn-outline">Contact Himalayan Wonder Expedition</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section-pad" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get in Touch</span>
+      <h2>Tell us about the journey you're dreaming of</h2>
+      <div class="flag-rule"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="contact-grid reveal">
+      <form onsubmit="event.preventDefault(); alert('Thank you — our travel team will be in touch shortly.');">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+          <div class="field"><label>Full Name</label><input type="text" required placeholder="Your name"></div>
+          <div class="field"><label>Email</label><input type="email" required placeholder="you@example.com"></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+          <div class="field"><label>Preferred Tour</label><input type="text" placeholder="e.g. Spiritual Bhutan, 7 Days"></div>
+          <div class="field"><label>Travel Dates</label><input type="text" placeholder="Approximate dates"></div>
+        </div>
+        <div class="field"><label>Your Message</label><textarea rows="5" placeholder="Tell us what you'd love to experience in Bhutan"></textarea></div>
+        <button type="submit" class="btn btn-dark">Send Enquiry</button>
+      </form>
+      <div>
+        <div class="contact-info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><h4>Office</h4><p>Gadradoleychen, Gatana, Paro, Kingdom of Bhutan</p></div>
+        </div>
+        <div class="contact-info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.9V19a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 1h2.2a2 2 0 012 1.7c.1 1 .3 2 .7 3a2 2 0 01-.5 2.1L7.6 8.9a16 16 0 006 6l1.1-1a2 2 0 012.1-.5c1 .4 2 .6 3 .7a2 2 0 011.7 2z"/></svg>
+          <div><h4>Phone</h4><p>+975 77743929<br>+975 17425288</p></div>
+        </div>
+        <div class="contact-info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
+          <div><h4>Email</h4><p>ongchukcurry@gmail.com<br>tsheringprtm@gmail.com</p></div>
+        </div>
+        <div class="contact-info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <div><h4>Office Hours</h4><p>Monday – Saturday, 9am – 6pm (BTT)</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">Himalayan Wonder Expedition</span>
+        <p>A licensed Bhutanese tour operator crafting handcrafted, sustainable journeys through the Land of the Thunder Dragon.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M14 9h3V6h-3a4 4 0 00-4 4v2H8v3h2v6h3v-6h3l1-3h-4v-2a1 1 0 011-1z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l6 3-6 3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#tours">Tour Packages</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#festivals">Festivals</a>
+        <a href="#about">About Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#contact">Contact</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Travel Guidelines</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Inspired</h4>
+        <p style="margin-top:0;">Seasonal itineraries and festival dates, a few times a year — never more.</p>
+        <div class="newsletter-row">
+          <input type="email" placeholder="Your email address">
+          <button onclick="this.previousElementSibling.value='';alert('Thank you for subscribing.');">Join</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Himalayan Wonder Expedition. All rights reserved.</span>
+      <span>Licensed Tour Operator · Kingdom of Bhutan</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox"><span class="lightbox-close" id="lightboxClose">&times;</span><img id="lightboxImg" src="" alt="Enlarged gallery photo"></div>
+
+<script>
+// Nav solid on scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('solid', window.scrollY > 60);
+});
+
+// Mobile menu
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+burger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal, .reveal-stagger');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.14 });
+revealEls.forEach(el => io.observe(el));
+
+// Animated counters
+const counters = document.querySelectorAll('.stat-num');
+const counterIO = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    counterIO.unobserve(el);
+    if (el.dataset.static) { el.textContent = el.dataset.static; return; }
+    const target = parseInt(el.dataset.count, 10);
+    const suffix = el.dataset.suffix || '';
+    const dur = 1500; let start = null;
+    function step(ts){
+      if(!start) start = ts;
+      const p = Math.min((ts - start) / dur, 1);
+      el.textContent = Math.floor(p * target) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+      else el.textContent = target + suffix;
+    }
+    requestAnimationFrame(step);
+  });
+}, { threshold: 0.5 });
+counters.forEach(c => counterIO.observe(c));
+
+// Testimonial slider
+const slides = document.querySelectorAll('.testi-slide');
+const dots = document.querySelectorAll('.testi-dots button');
+let ti = 0;
+function showSlide(i){
+  slides.forEach((s,idx) => s.classList.toggle('active', idx === i));
+  dots.forEach((d,idx) => d.classList.toggle('active', idx === i));
+  ti = i;
+}
+dots.forEach(d => d.addEventListener('click', () => showSlide(parseInt(d.dataset.i,10))));
+setInterval(() => showSlide((ti + 1) % slides.length), 6000);
+
+// Gallery lightbox
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+document.getElementById('gallery').addEventListener('click', (e) => {
+  if (e.target.tagName === 'IMG'){
+    lightboxImg.src = e.target.src.replace('w=700','w=1600');
+    lightboxImg.alt = e.target.alt;
+    lightbox.classList.add('open');
+  }
+});
+document.getElementById('lightboxClose').addEventListener('click', () => lightbox.classList.remove('open'));
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+</script>
+</body>
+</html>
